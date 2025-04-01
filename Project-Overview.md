@@ -10,7 +10,7 @@ Hardware using in this project is Beaglebone black
 # Open Source Projects Used
 NA
 
-Previously Discussed Content
+# Previously Discussed Content
 Buildroot script, and driver structure
 
 # New Content
