@@ -3,6 +3,8 @@ This project is an attitude and heading reference system (AHRS) that reads accel
 
 MPU 9250 ---I2C----> Bealgebone black ---I2C---> LCD
 
+Motivation: AHRS is essential to various vehicles that help them localize in space, ensuring them can navigate to their correct destination.
+
 # Target Build System
 Buildroot build system
 
