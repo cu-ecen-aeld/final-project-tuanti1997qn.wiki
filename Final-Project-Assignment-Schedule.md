@@ -14,6 +14,6 @@ Please use these status icons for the status column:
 
 | Target Milestone  | Status | Owner         | Issue link    |
 | ----------------- | ------ | ------------- | ------------- |
-| Sprint 1          | ➕     | tuanti1997qn  | Content Cell  |
+| Sprint 1          | ➕     | tuanti1997qn  | [setup buildroot](https://github.com/cu-ecen-aeld/final-project-tuanti1997qn/issues/1)  |
 | Sprint 1          | ❌     | tuanti1997qn  | Content Cell  |
 
