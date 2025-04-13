@@ -11,11 +11,11 @@ The video demonstrates:
 ## Challenges
 My most difficult challenge when implementing this project were:
 
-* Challenge 1
-* Challenge 2
+* Accessing I2C bus both from kernel and user space.
+* Filter raw imu data and convert it to euler angles
 
 ## Lessons Learned
 The most important topics I learned from this project were:
 
-* Lesson 1
-* Lesson 2
+* Bring up a beagle bone from buildroot to the application 
+
