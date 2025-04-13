@@ -12,7 +12,8 @@ Buildroot build system
 Hardware used in this project is the Beaglebone black
 
 # Open Source Projects Used
-[ssd1306](ttps://github.com/vkomenda/ssd1306)
+[ssd1306](https://github.com/vkomenda/ssd1306)
+
 [Madgwick filter](https://github.com/bjohnsonfl/Madgwick_Filter)
 
 # Previously Discussed Content
