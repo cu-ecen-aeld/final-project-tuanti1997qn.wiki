@@ -16,6 +16,6 @@ Please use these status icons for the status column:
 | ----------------- | ------ | ------------- | ------------- |
 | Sprint 1          | ✔️     | tuanti1997qn  | [Setup buildroot](https://github.com/cu-ecen-aeld/final-project-tuanti1997qn/issues/1)  |
 | Sprint 2          | ✔️     | tuanti1997qn  | [Create imu driver](https://github.com/cu-ecen-aeld/final-project-tuanti1997qn/issues/2)  |
-| Sprint 3          | ❌     | tuanti1997qn  | [Create imu driver](https://github.com/cu-ecen-aeld/final-project-tuanti1997qn/issues/3)  |
+| Sprint 3          | ❌     | tuanti1997qn  | [Display to lcd](https://github.com/cu-ecen-aeld/final-project-tuanti1997qn/issues/3)  |
 
 
