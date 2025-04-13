@@ -28,7 +28,7 @@ NA
 # Source Code Organization
 Buildroot Repository will be hosted at [buildroot repo](https://github.com/cu-ecen-aeld/final-project-tuanti1997qn)
 
-Application code will be hosted in a repository at [TBD]
+Application code will be hosted in a repository at [simple_AHRS](https://github.com/tuanti1997qn/simple_AHRS)
 
 # Team project members:
 tuanti1997qn
