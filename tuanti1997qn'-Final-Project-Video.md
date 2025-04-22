@@ -2,11 +2,8 @@
 This page provide's an overview of Tuan's contribution to the AESD Final Project
 
 # Video Outline
-See TBU
-
+[Project demo](https://photos.app.goo.gl/i9daFp7GDuynB2CaA)
 The video demonstrates:
-
-* Setup of widget X
 
 ## Challenges
 My most difficult challenge when implementing this project were:
