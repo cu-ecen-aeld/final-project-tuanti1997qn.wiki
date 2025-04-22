@@ -2,8 +2,10 @@
 This page provide's an overview of Tuan's contribution to the AESD Final Project
 
 # Video Outline
-[Project demo](https://photos.app.goo.gl/i9daFp7GDuynB2CaA)
+
 The video demonstrates:
+
+[Project demo](https://photos.app.goo.gl/i9daFp7GDuynB2CaA)
 
 ## Challenges
 My most difficult challenge when implementing this project were:
